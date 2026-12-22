@@ -11,9 +11,12 @@ By **Jay Chugstein** (jaychugstein) · MIT License · Arduboy FX / FX-C (uses th
 ## Get it
 
 - **In your browser:** [play it now](https://jaychugstein.github.io/Cannon-Father/) (works on phones too)
-- **On your Arduboy FX or FX-C:** get the `.arduboy` file from [Releases](https://github.com/jaychugstein/Cannon-Father/releases/latest)
+- **On your Arduboy, the easy way:** [open this page and click once](https://jaychugstein.github.io/Arduboy-Collection/). It puts all 15 of my games on an FX or FX-C, this one included, and replaces what's on there now
+- **Just this game, on an Arduboy FX-C** (USB-C socket): [download CannonFather-FX-C.arduboy](https://github.com/jaychugstein/Cannon-Father/raw/main/release/CannonFather-FX-C.arduboy)
+- **Just this game, on an Arduboy FX** (micro USB socket): get CannonFather.arduboy from [Releases](https://github.com/jaychugstein/Cannon-Father/releases/latest)
+- To put a download on, open the [Arduboy Web Flasher](https://bateske.github.io/ArduboyWebFlasher/) in Chrome or Edge and pick the file
 - **On your POOM:** [install it from this page](https://jaychugstein.github.io/POOM-Apps/#arduboy)
-- **All 15 of my games at once:** [The Jay Chugstein Collection](https://github.com/jaychugstein/Arduboy-Collection)
+- **All 15 of my games together:** [The Jay Chugstein Collection](https://github.com/jaychugstein/Arduboy-Collection)
 
 ![](images/screenshot4.png) ![](images/screenshot5.png)
 
@@ -54,9 +57,9 @@ bounces, bibles dropped, souls saved, your total and your rank — from
 
 ## Install
 
-Load `release/CannonFather.arduboy` with any FX-aware uploader (for example the
+Load `release/CannonFather.arduboy` (FX) or `release/CannonFather-FX-C.arduboy` (FX-C) with any FX-aware uploader (for example the
 Arduboy Web Flasher or the Arduboy-Python-Utilities), or the `.hex` together
-with `release/CannonFather-fxdata.bin`.
+with `release/CannonFather-fxdata.bin` (these loose files are for the FX).
 
 The game is built with `ARDUBOY_NO_USB` to save space, like most cart games:
 to upload something else afterwards, press reset when the uploader asks.
